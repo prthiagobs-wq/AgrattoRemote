@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#EFEFEF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Seletor de Protocolo -->
+        <Spinner
+            android:id="@+id/spinnerProtocol"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginBottom="12dp"
+            android:background="#FFFFFF"
+            android:paddingHorizontal="12dp" />
+
+        <!-- Visor LCD -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:layout_marginBottom="20dp"
+            android:background="#8FA382"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/tvPowerStatus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="DESLIGADO"
+                android:textColor="#1B2A16"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvTemp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="24°C"
+                android:textColor="#1B2A16"
+                android:textSize="46sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvDetails"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="MODO: FRIO  |  VENT: AUTO"
+                android:textColor="#1B2A16"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <!-- Linha 1: MODE, UVC, SLEEP -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnMode"
+                android:layout_width="0dp"
+                android:layout_height="52dp"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                android:text="MODE"
+                android:textSize="12sp" />
+
+            <Button
+                android:id="@+id/btnUvc"
+                android:layout_width="0dp"
+                android:layout_height="52dp"
+                android:layout_marginHorizontal="4dp"
+                android:layout_weight="1"
+                android:text="UVC"
+                android:textSize="12sp" />
+
+            <Button
+                android:id="@+id/btnSleep"
+                android:layout_width="0dp"
+                android:layout_height="52dp"
+                android:layout_marginStart="8dp"
+                android:layout_weight="1"
+                android:text="SLEEP"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <!-- Centro: TURBO -->
+        <Button
+            android:id="@+id/btnTurbo"
+            android:layout_width="140dp"
+            android:layout_height="48dp"
+            android:layout_marginBottom="8dp"
+            android:text="TURBO"
+            android:textSize="13sp" />
+
+        <!-- Centro: ▼  POWER  ▲ -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnTempDown"
+                android:layout_width="76dp"
+                android:layout_height="64dp"
+                android:layout_marginEnd="12dp"
+                android:text="▼"
+                android:textSize="20sp" />
+
+            <Button
+                android:id="@+id/btnPower"
+                android:layout_width="84dp"
+                android:layout_height="84dp"
+                android:backgroundTint="#D32F2F"
+                android:text="⏻"
+                android:textColor="#FFFFFF"
+                android:textSize="26sp" />
+
+            <Button
+                android:id="@+id/btnTempUp"
+                android:layout_width="76dp"
+                android:layout_height="64dp"
+                android:layout_marginStart="12dp"
+                android:text="▲"
+                android:textSize="20sp" />
+        </LinearLayout>
+
+        <!-- Centro: SPEED -->
+        <Button
+            android:id="@+id/btnSpeed"
+            android:layout_width="140dp"
+            android:layout_height="48dp"
+            android:layout_marginBottom="20dp"
+            android:text="SPEED"
+            android:textSize="13sp" />
+
+        <!-- Linha 2: I FEEL, V-SWEEP, TIMER -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnIFeel"
+                android:layout_width="0dp"
+                android:layout_height="52dp"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                android:text="I FEEL"
+                android:textSize="11sp" />
+
+            <Button
+                android:id="@+id/btnVSweep"
+                android:layout_width="0dp"
+                android:layout_height="52dp"
+                android:layout_marginHorizontal="4dp"
+                android:layout_weight="1"
+                android:text="V-SWEEP"
+                android:textSize="11sp" />
+
+            <Button
+                android:id="@+id/btnTimer"
+                android:layout_width="0dp"
+                android:layout_height="52dp"
+                android:layout_marginStart="8dp"
+                android:layout_weight="1"
+                android:text="TIMER"
+                android:textSize="11sp" />
+        </LinearLayout>
+
+        <!-- Linha 3: CLEAN, H-SWEEP, DISPLAY -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnClean"
+                android:layout_width="0dp"
+                android:layout_height="52dp"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                android:text="CLEAN"
+                android:textSize="11sp" />
+
+            <Button
+                android:id="@+id/btnHSweep"
+                android:layout_width="0dp"
+                android:layout_height="52dp"
+                android:layout_marginHorizontal="4dp"
+                android:layout_weight="1"
+                android:text="H-SWEEP"
+                android:textSize="11sp" />
+
+            <Button
+                android:id="@+id/btnDisplay"
+                android:layout_width="0dp"
+                android:layout_height="52dp"
+                android:layout_marginStart="8dp"
+                android:layout_weight="1"
+                android:text="DISPLAY"
+                android:textSize="11sp" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvIrWarning"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:textColor="#B71C1C"
+            android:textSize="12sp"
+            android:visibility="gone" />
+
+    </LinearLayout>
+</ScrollView>
