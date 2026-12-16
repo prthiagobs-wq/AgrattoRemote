@@ -121,6 +121,7 @@ class IrTransmitter(context: Context) {
             }
         }
         pulses.add(500)
+        pulses.add(10000)
         return pulses.toIntArray()
     }
 
@@ -171,6 +172,7 @@ class IrTransmitter(context: Context) {
             }
         }
         pulses.add(620)
+        pulses.add(10000)
         return pulses.toIntArray()
     }
 
